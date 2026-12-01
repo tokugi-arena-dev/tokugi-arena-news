@@ -1,0 +1,12 @@
+{
+  "schema_version": 1,
+  "app_id": 5603390,
+  "valid_until": "2026-12-01T10:15:00Z",
+  "online_windows": [
+    {
+      "opens": "2026-12-01T10:10:00Z",
+      "closes": "2026-12-01T10:15:00Z"
+    }
+  ],
+  "skill_unlocks": []
+}
