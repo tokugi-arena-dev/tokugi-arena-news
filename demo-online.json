@@ -24,12 +24,5 @@
       "closes": "2026-12-02T20:59:00Z"
     }
   ],
-  "skill_unlocks": [
-    {
-      "at": "2026-12-02T21:06:54Z",
-      "skills": [
-        "JumpPad"
-      ]
-    }
-  ]
+  "skill_unlocks": []
 }
