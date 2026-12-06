@@ -2,16 +2,13 @@
   "schema_version": 1,
   "articles": [
     {
-      "id": "playtest-survey",
-      "revision": 2,
-      "date": "2026-10-06",
-      "title_ja": "プレイテストアンケートにご協力ください",
-      "title_en": "Tell us what you think of the playtest",
-      "body_ja": "TOKUGI ARENAを遊んでいただき、ありがとうございます！\n\n楽しかったところ、気になったところ、分かりにくかったことなど、率直な感想をお聞かせください。\n\nいただいたご意見は、今後の改善の参考にさせていただきます。",
-      "body_en": "Thank you for playing TOKUGI ARENA!\n\nWe would love to hear what you enjoyed, what bothered you, and anything that was difficult to understand.\n\nYour feedback will help us improve the game.",
-      "url": "https://docs.google.com/forms/d/e/1FAIpQLSe945vuzSq0Vjy5KsAKvZPOYTjcowChZ29mz7CT1aOBoxaInA/viewform",
-      "link_label_ja": "アンケートに回答する",
-      "link_label_en": "TAKE THE SURVEY"
+      "id": "demo-online-opening-20261212",
+      "revision": 1,
+      "date": "2026-12-07",
+      "title_ja": "体験版のオンライン対戦を12月12日に開放！",
+      "title_en": "Demo online matches open December 12",
+      "body_ja": "12月12日（土）20:00〜23:00（日本時間）に、体験版でオンライン対戦が遊べます。\n\nPlaytest版は引き続き遊べます。",
+      "body_en": "Online matches in the demo will be available on Saturday, December 12, from 20:00 to 23:00 JST (11:00 to 14:00 UTC).\n\nThe Playtest remains available as usual."
     }
   ]
 }
