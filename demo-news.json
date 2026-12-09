@@ -2,6 +2,27 @@
   "schema_version": 1,
   "articles": [
     {
+      "id": "feedback-form-20261210",
+      "revision": 1,
+      "date": "2026-12-10",
+      "title_ja": "不具合報告・ご要望はこちら",
+      "body_ja": "不具合や気になったこと、追加してほしい機能があれば、下のフォームからお知らせください。不具合の場合は、どの画面で何をしたときに起きたかを書いていただけると助かります。",
+      "title_en": "Report a bug or send feedback",
+      "body_en": "Use the form below to report a bug or suggest an improvement. For bugs, please tell us where it happened and what you were doing.",
+      "title_zh_hans": "提交问题报告或建议",
+      "body_zh_hans": "如果遇到问题，或有想添加的功能，请通过下方表单告诉我们。报告问题时，可以注明发生问题的界面和当时的操作。",
+      "title_zh_hant": "回報問題或提供建議",
+      "body_zh_hant": "如果遇到問題，或有想新增的功能，請透過下方表單告訴我們。回報問題時，可以註明發生問題的畫面和當時的操作。",
+      "title_ko": "버그 신고 및 건의",
+      "body_ko": "문제가 발생했거나 추가되었으면 하는 기능이 있다면 아래 양식으로 알려 주세요. 버그를 신고할 때는 문제가 발생한 화면과 당시 조작을 함께 적어 주세요.",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScH8DoFej6hSY89Ikw-inWsWqw3w4eZHnjfWKSQ4tsnybhcUw/viewform",
+      "link_label_ja": "報告・要望フォームを開く",
+      "link_label_en": "Open feedback form",
+      "link_label_zh_hans": "打开反馈表单",
+      "link_label_zh_hant": "開啟意見回饋表單",
+      "link_label_ko": "신고·건의 양식 열기"
+    },
+    {
       "id": "demo-online-opening-20261212",
       "revision": 1,
       "date": "2026-12-07",
