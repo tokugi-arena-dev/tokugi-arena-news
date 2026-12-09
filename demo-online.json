@@ -28,12 +28,7 @@
       "closes": "2026-12-12T14:00:00Z"
     }
   ],
-  "qa_online_windows": [
-    {
-      "opens": "2026-12-09T21:48:38Z",
-      "closes": "2026-12-09T22:11:38Z"
-    }
-  ],
+  "qa_online_windows": [],
   "skill_unlocks": [
     {
       "at": "2026-12-09T21:25:44Z",
