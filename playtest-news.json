@@ -1,14 +1,4 @@
 {
   "schema_version": 1,
-  "articles": [
-    {
-      "id": "practice-online-specialty-20261218",
-      "revision": 1,
-      "date": "2026-12-18",
-      "title_ja": "【既知の不具合】練習後のオンライン対戦について",
-      "body_ja": "練習で特技を変更したあと、オンライン対戦で特技が正常に使用できなくなる場合があります。\n\n練習後にオンライン対戦を遊ぶ際は、メインメニューまたは待機室の「装備変更」から、使用する特技を再度装備してください。\n\n本不具合は次回のアップデートで修正予定です。\nご不便をおかけして申し訳ありません。",
-      "title_en": "[Known issue] Online matches after Practice",
-      "body_en": "If you change your specialty in Practice, it may not work correctly in online matches afterward.\n\nBefore playing online after Practice, open Edit Loadout from the main menu or lobby and re-equip the specialty you want to use.\n\nWe plan to fix this issue in the next update.\nWe apologize for the inconvenience."
-    }
-  ]
+  "articles": []
 }
