@@ -23,19 +23,19 @@
       "link_label_ko": "신고·건의 양식 열기"
     },
     {
-      "id": "demo-online-opening-20261212",
+      "id": "demo-online-opening-20261226",
       "revision": 1,
-      "date": "2026-12-07",
-      "title_ja": "体験版のオンライン対戦を12月12日に開放！",
-      "title_en": "Demo online matches open December 12",
-      "body_ja": "12月12日（土）20:00〜23:00（日本時間）に、体験版でオンライン対戦が遊べます。",
-      "body_en": "Online matches in the demo will be available on Saturday, December 12, from 20:00 to 23:00 JST (11:00 to 14:00 UTC).",
-      "title_zh_hans": "试玩版将于12月12日开放在线对战",
-      "body_zh_hans": "12月12日（周六）20:00至23:00（日本时间），试玩版将开放在线对战。",
-      "title_zh_hant": "試玩版將於12月12日開放線上對戰",
-      "body_zh_hant": "12月12日（六）20:00 至 23:00（日本時間），試玩版將開放線上對戰。",
-      "title_ko": "체험판 온라인 대전 12월 12일 개방",
-      "body_ko": "12월 12일(토) 20:00~23:00(일본 시간)에 체험판에서 온라인 대전을 즐길 수 있습니다."
+      "date": "2026-12-22",
+      "title_ja": "12月26日（土）第2回オンライン対戦解放！",
+      "title_en": "December 26 — Second online play session",
+      "body_ja": "12月26日（土）20:00〜23:00（日本時間）に、体験版の第2回オンライン対戦を解放します。\nメインメニューの「オンライン対戦」からご参加ください！",
+      "body_en": "Join us for the second online play session in the demo on Saturday, December 26, from 11:00 to 14:00 UTC (20:00–23:00 JST).\nSelect ONLINE MATCH from the main menu to join!",
+      "title_zh_hans": "12月26日（周六）第二次开放在线对战！",
+      "body_zh_hans": "试玩版将于12月26日（周六）19:00至22:00（北京时间）第二次开放在线对战。\n欢迎从主菜单选择“在线对战”参加！",
+      "title_zh_hant": "12月26日（六）第二次開放線上對戰！",
+      "body_zh_hant": "試玩版將於12月26日（六）19:00 至 22:00（台灣時間）第二次開放線上對戰。\n歡迎在主選單選擇「線上對戰」參加！",
+      "title_ko": "12월 26일(토) 제2차 온라인 대전 오픈!",
+      "body_ko": "12월 26일(토) 20:00~23:00(한국 시간)에 체험판에서 두 번째 온라인 대전이 열립니다.\n메인 메뉴에서 ‘온라인 대전’을 선택해 참여해 주세요!"
     }
   ]
 }
